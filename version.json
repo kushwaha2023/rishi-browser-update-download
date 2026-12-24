@@ -1,10 +1,10 @@
 {
-  "version": "1.1.5",
-  "notes": "Window ke teeno buttons (- square x) Windows jaisa: 46px, kone par flush, red hover. New tab (+) button tab ke bilkul barabar. Update check ab cache-proof (?t=timestamp) isliye naya version turant dikhta hai.",
-  "url": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.5/Rishi-Setup-1.1.5.exe",
-  "download": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.5/Rishi-Setup-1.1.5.exe",
-  "page": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/tag/v1.1.5",
-  "file": "Rishi-Setup-1.1.5.exe",
-  "size": 219170428,
-  "sha256": "960c1697ecd162d20248605ac1f639787afb8642e5259aa1688a3c39541b904d"
+  "version": "1.1.6",
+  "notes": "Extensions panel: har extension ki row clickable (popup -> naya tab, warna options page, warna folder), har row me on/off toggle aur Remove, hover par pointer, aur panel ki saari strings Hindi/Hinglish/English me.",
+  "url": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.6/Rishi-Setup-1.1.6.exe",
+  "download": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.6/Rishi-Setup-1.1.6.exe",
+  "page": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/tag/v1.1.6",
+  "file": "Rishi-Setup-1.1.6.exe",
+  "size": 219171772,
+  "sha256": "525f66da86043694b1f84709adf43764999f78a74a04d7a90d89e5a63f4f234f"
 }
