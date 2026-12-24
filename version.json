@@ -1,10 +1,10 @@
 {
-  "version": "1.1.6",
-  "notes": "Extensions panel: har extension ki row clickable (popup -> naya tab, warna options page, warna folder), har row me on/off toggle aur Remove, hover par pointer, aur panel ki saari strings Hindi/Hinglish/English me.",
-  "url": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.6/Rishi-Setup-1.1.6.exe",
-  "download": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.6/Rishi-Setup-1.1.6.exe",
-  "page": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/tag/v1.1.6",
-  "file": "Rishi-Setup-1.1.6.exe",
-  "size": 219171772,
-  "sha256": "525f66da86043694b1f84709adf43764999f78a74a04d7a90d89e5a63f4f234f"
+  "version": "1.1.7",
+  "notes": "Black screen / hang fix: hardware acceleration ab default OFF (Settings > Appearance me toggle), GPU crash par page khud reload, watchdog dialog (Reload karo / Band karo) jab page jawab na de, aur crash log %APPDATA%\\Rishi\\crash-log.txt.",
+  "url": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.7/Rishi-Setup-1.1.7.exe",
+  "download": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.7/Rishi-Setup-1.1.7.exe",
+  "page": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/tag/v1.1.7",
+  "file": "Rishi-Setup-1.1.7.exe",
+  "size": 219175014,
+  "sha256": "539028613f765cbad13140610fc34cc7d3c6bd2b7e39d6f68aa80282474fb64c"
 }
