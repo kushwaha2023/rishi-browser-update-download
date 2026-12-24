@@ -1,10 +1,10 @@
 {
-  "version": "1.1.7",
-  "notes": "Black screen / hang fix: hardware acceleration ab default OFF (Settings > Appearance me toggle), GPU crash par page khud reload, watchdog dialog (Reload karo / Band karo) jab page jawab na de, aur crash log %APPDATA%\\Rishi\\crash-log.txt.",
-  "url": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.7/Rishi-Setup-1.1.7.exe",
-  "download": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.7/Rishi-Setup-1.1.7.exe",
-  "page": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/tag/v1.1.7",
-  "file": "Rishi-Setup-1.1.7.exe",
-  "size": 219175014,
-  "sha256": "539028613f765cbad13140610fc34cc7d3c6bd2b7e39d6f68aa80282474fb64c"
+  "version": "1.1.8",
+  "notes": "App khulte hi koi tab nahi (sirf window + address bar), pehla tab user ke site kholne/+ dabane par. Extensions row click par popup chhoti window me (naya tab nahi). Pichhle tabs wapas kholo setting ab kaam karti hai. 1.1.7 se: hardware acceleration default OFF, GPU crash recovery, watchdog dialog, crash log %APPDATA%\\Rishi\\crash-log.txt.",
+  "url": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.8/Rishi-Setup-1.1.8.exe",
+  "download": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.8/Rishi-Setup-1.1.8.exe",
+  "page": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/tag/v1.1.8",
+  "file": "Rishi-Setup-1.1.8.exe",
+  "size": 219176080,
+  "sha256": "a958e2ff2a0c46edeb1f87703ff6aa556a917f79517aa86ac50a042722212a21"
 }
