@@ -1,10 +1,10 @@
 {
-  "version": "1.1.1",
-  "notes": "One-click update (Settings > Update ka Update karo button), passwords save/autofill, downloads panel, history, built-in ad block, PDF side-by-side + Hindi/English translation + notes export, extensions.",
-  "url": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.1/Rishi-Setup-1.1.1.exe",
-  "download": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.1/Rishi-Setup-1.1.1.exe",
-  "page": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/tag/v1.1.1",
-  "file": "Rishi-Setup-1.1.1.exe",
-  "size": 220196826,
-  "sha256": "a917f8eb534546cca16c4f190c0dedb323c59b9ed915363ba7d80a92ba48b785"
+  "version": "1.1.2",
+  "notes": "Snap Layouts (maximize par hover -> 6 layout), new tab (+) button center align, toolbar ke saare icons ke toggle, Language me Hindi (Devanagari) / Hinglish / English teen options, close (x) button corner me flush.",
+  "url": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.2/Rishi-Setup-1.1.2.exe",
+  "download": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.2/Rishi-Setup-1.1.2.exe",
+  "page": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/tag/v1.1.2",
+  "file": "Rishi-Setup-1.1.2.exe",
+  "size": 219156143,
+  "sha256": "332aab0251e0f8bc570b07bad5d611e94c5bc5d15567b5886c84d4045b954502"
 }
