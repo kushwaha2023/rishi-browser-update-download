@@ -1,10 +1,10 @@
 {
-  "version": "1.1.8",
-  "notes": "App khulte hi koi tab nahi (sirf window + address bar), pehla tab user ke site kholne/+ dabane par. Extensions row click par popup chhoti window me (naya tab nahi). Pichhle tabs wapas kholo setting ab kaam karti hai. 1.1.7 se: hardware acceleration default OFF, GPU crash recovery, watchdog dialog, crash log %APPDATA%\\Rishi\\crash-log.txt.",
-  "url": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.8/Rishi-Setup-1.1.8.exe",
-  "download": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.8/Rishi-Setup-1.1.8.exe",
-  "page": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/tag/v1.1.8",
-  "file": "Rishi-Setup-1.1.8.exe",
-  "size": 219176080,
-  "sha256": "a958e2ff2a0c46edeb1f87703ff6aa556a917f79517aa86ac50a042722212a21"
+  "version": "1.1.10",
+  "notes": "Chhota (differential) update: sirf badla hua hissa download hota hai (maapa: 48.38 MB vs poora 209.36 MB). Pehli baar naye updater par aane ke liye ek poora installer lagega, uske baad chhota.",
+  "url": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.10/Rishi-Setup-1.1.10.exe",
+  "download": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.10/Rishi-Setup-1.1.10.exe",
+  "page": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/tag/v1.1.10",
+  "file": "Rishi-Setup-1.1.10.exe",
+  "size": 219531209,
+  "sha256": "aa615eff9c501374b16d2f3251890f2ab578db5f07ac0bef3e819a53eb935cb3"
 }
