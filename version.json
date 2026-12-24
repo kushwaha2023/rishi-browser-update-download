@@ -1,10 +1,10 @@
 {
-  "version": "1.1.2",
-  "notes": "Snap Layouts (maximize par hover -> 6 layout), new tab (+) button center align, toolbar ke saare icons ke toggle, Language me Hindi (Devanagari) / Hinglish / English teen options, close (x) button corner me flush.",
-  "url": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.2/Rishi-Setup-1.1.2.exe",
-  "download": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.2/Rishi-Setup-1.1.2.exe",
-  "page": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/tag/v1.1.2",
-  "file": "Rishi-Setup-1.1.2.exe",
-  "size": 219156143,
-  "sha256": "332aab0251e0f8bc570b07bad5d611e94c5bc5d15567b5886c84d4045b954502"
+  "version": "1.1.3",
+  "notes": "Fix: target=_blank links aur window.open popups ab naya window nahi kholte, usi window me naya tab banta hai. Login popups pehle jaise window me. 1.1.2 se: Snap Layouts flyout, + button center, 14 toolbar toggles, Language (Hindi/Hinglish/English), close x corner me flush.",
+  "url": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.3/Rishi-Setup-1.1.3.exe",
+  "download": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.3/Rishi-Setup-1.1.3.exe",
+  "page": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/tag/v1.1.3",
+  "file": "Rishi-Setup-1.1.3.exe",
+  "size": 219156681,
+  "sha256": "7f67d6237404b49483555c5ddca86626142ffc4ae87666acc21448bbc2f68503"
 }
