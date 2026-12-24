@@ -1,10 +1,10 @@
 {
-  "version": "1.1.4",
-  "notes": "Toolbar me main menu (New tab, New window, Passwords, History, Bookmarks, Downloads, Extensions, Delete browsing data, Zoom, Print, Find, Settings, Exit), poore app ki language (Hindi/Hinglish/English), installer ab purane path par upgrade karta hai aur chal raha Rishi band karke install karta hai.",
-  "url": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.4/Rishi-Setup-1.1.4.exe",
-  "download": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.4/Rishi-Setup-1.1.4.exe",
-  "page": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/tag/v1.1.4",
-  "file": "Rishi-Setup-1.1.4.exe",
-  "size": 219170264,
-  "sha256": "3a4c5c25bb9e497909870cf65fc2361b9a258ce98295861cdf6e3ef0341ae427"
+  "version": "1.1.5",
+  "notes": "Window ke teeno buttons (- square x) Windows jaisa: 46px, kone par flush, red hover. New tab (+) button tab ke bilkul barabar. Update check ab cache-proof (?t=timestamp) isliye naya version turant dikhta hai.",
+  "url": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.5/Rishi-Setup-1.1.5.exe",
+  "download": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/download/v1.1.5/Rishi-Setup-1.1.5.exe",
+  "page": "https://github.com/kushwaha2023/rishi-browser-update-download/releases/tag/v1.1.5",
+  "file": "Rishi-Setup-1.1.5.exe",
+  "size": 219170428,
+  "sha256": "960c1697ecd162d20248605ac1f639787afb8642e5259aa1688a3c39541b904d"
 }
